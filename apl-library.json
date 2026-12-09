@@ -1,20 +1,20 @@
 {
-  "name": "solcast",
-  "package": "solcast",
-  "version": "1.0.0",
-  "title": "مكتبة solcast — مكتبة solcast للغة APL للغة APL",
-  "description": "مكتبة solcast للغة APL. كلمات عربية للغة APL تلف حزمة solcast.",
-  "entry": "solcast_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "solcast"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "solcast"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-solcast"
+ "name": "solcast",
+ "package": "solcast",
+ "version": "1.0.0",
+ "title": "مكتبة solcast للغة APL",
+ "description": "مكتبة solcast للغة APL. كلمات عربية للغة APL تلف حزمة solcast.",
+ "entry": "solcast_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "solcast"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "solcast"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-solcast"
 }
