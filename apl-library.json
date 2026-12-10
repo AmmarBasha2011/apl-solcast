@@ -3,7 +3,7 @@
  "package": "solcast",
  "version": "1.0.0",
  "title": "مكتبة solcast للغة APL",
- "description": "مكتبة solcast للغة APL. كلمات عربية للغة APL تلف حزمة solcast.",
+ "description": "توقّعات الطاقة الشمسية بأسماء عربية: المواقع والتاريخية واللحظية.",
  "entry": "solcast_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
